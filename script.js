@@ -15,7 +15,7 @@ carbonNatural.style.display = "flex";
 orderBtn.style.display = "block";
 
 // скрываем корзину
-document.querySelectorAll(".cart__position, .cart__posison").forEach(item => {
+document.querySelectorAll(".cart__position").forEach(item => {
   item.style.display = "none";
 });
 totalPriceSection.style.display = "none";
